@@ -120,8 +120,12 @@ function resolveTopicEntries(topic, aliasIndex) {
   return found;
 }
 
+function spacedWord(word) {
+  return word.split("/").flatMap((part, i) => (i ? [<span className="word-slash" key={i}>/</span>, part] : [part]));
+}
+
 function visualWordWidth(word) {
-  const narrow = { i: 0.55, l: 0.58, t: 0.68, f: 0.7, j: 0.7, r: 0.76, ".": 0.35, " ": 0.45 };
+  const narrow = { i: 0.55, l: 0.58, t: 0.68, f: 0.7, j: 0.7, r: 0.76, ".": 0.35, " ": 0.78, "/": 0.85 };
   return [...word.toLowerCase()].reduce((total, letter) => {
     if (letter === "m" || letter === "w") return total + 1.3;
     return total + (narrow[letter] || 1);
@@ -405,7 +409,7 @@ export default function App() {
                     <span className="front-kicker">FCE word · {activeLabel}</span>
                     <span className="front-center">
                       {card.image && <span className="clue-frame"><img src={card.image} alt={card.imageAlt} /></span>}
-                      <span className={`headword ${headwordSize}`}>{card.headword}</span>
+                      <span className={`headword ${headwordSize}`}>{spacedWord(card.headword)}</span>
                       <button
                         type="button"
                         className={`audio-button ${speaking ? "is-speaking" : ""} ${audioError ? "has-error" : ""}`}
@@ -420,7 +424,7 @@ export default function App() {
                 ) : (
                   <span className="card-face card-back" key={`back-${card.slug}`}>
                     <span className="back-topline">
-                      <span className="back-word">{card.headword}</span>
+                      <span className="back-word">{spacedWord(card.headword)}</span>
                       <span className="part-of-speech">{card.partOfSpeech}</span>
                     </span>
                     <span className="chinese">{card.chineseGlosses.join(" · ")}</span>
