@@ -2,7 +2,7 @@
 
 ## 项目概述
 
-Cambridge FCE Flashcards — 一个基于 React 19 + Vite 7 的纯前端闪卡学习应用，涵盖 Cambridge FCE 考试的 24 个单元词汇，支持图片提示、发音播放、进度追踪和深色模式。
+Cambridge FCE Flashcards — 一个基于 React 19 + Vite 7 的纯前端闪卡学习应用，涵盖 English Vocabulary Profile B2 级、且不在 KET 和 PET 词卡里的全部词汇（按 A–Z 分组，另有 EVP 话题列表），支持图片提示、发音播放、进度追踪和深色模式。
 
 ## 技术栈
 
@@ -13,7 +13,7 @@ Cambridge FCE Flashcards — 一个基于 React 19 + Vite 7 的纯前端闪卡�
 - **包管理器**: pnpm
 - **运行时**: Node.js 24
 - **数据**: 静态 JSON（`src/data/fce-course.json`）
-- **图片**: WebP 格式，按单元分目录存放（`public/images/u01` ~ `u24`）
+- **图片**: WebP 格式，按首字母分目录存放（`public/images/a` ~ `xyz`）
 
 ## 目录结构
 
@@ -28,7 +28,8 @@ Cambridge FCE Flashcards — 一个基于 React 19 + Vite 7 的纯前端闪卡�
 ├── public/
 │   ├── icon.svg           # PWA 图标
 │   ├── manifest.webmanifest # PWA manifest
-│   └── images/            # 闪卡图片（u01 ~ u24，WebP 格式）
+│   ├── images/            # 闪卡图片（a ~ xyz，WebP 格式）
+│   └── audio/uk/          # 英式女声发音（a ~ xyz，MP3）
 ├── scripts/
 │   ├── coze-preview-build.sh  # 预览构建脚本
 │   ├── coze-preview-run.sh    # 预览运行脚本
@@ -39,11 +40,7 @@ Cambridge FCE Flashcards — 一个基于 React 19 + Vite 7 的纯前端闪卡�
     ├── App.jsx            # 主组件（闪卡逻辑、进度管理、主题切换）
     ├── styles.css         # 全局样式
     └── data/              # 课程数据 JSON 文件
-        ├── fce-course.json
-        ├── fce-source.json
-        ├── fce-content-reviewed.json
-        ├── fce-content-audit.json
-        └── fce-overlap-audit.json
+        └── fce-course.json   # 由 scripts/evp/ 生成
 ```
 
 ## 关键入口 / 核心模块
@@ -52,10 +49,11 @@ Cambridge FCE Flashcards — 一个基于 React 19 + Vite 7 的纯前端闪卡�
 - **`src/App.jsx`**: 单文件主组件，包含全部业务逻辑：
   - 闪卡翻转动画与导航
   - 学习进度持久化（localStorage）
-  - 单元完成庆祝动画
+  - 字母组完成庆祝动画、EVP 话题列表
   - 深色/浅色主题切换
   - 发音播放（Web Audio API）
-- **`src/data/fce-course.json`**: 24 个单元的完整课程数据
+- **`src/data/fce-course.json`**: 完整课程数据（A–Z 分组 + 话题列表）
+- **`scripts/evp/`**: 重建流程：EVP B2 词表 → 去掉 KET/PET → DeepSeek 写释义例句 → Seedream 4.0 画图 → edge-tts 发音 → assemble.py 合成
 - **`vite.config.js`**: Vite 配置，HMR 已禁用，构建目标 ES2020
 
 ## 运行与预览
@@ -81,7 +79,7 @@ Cambridge FCE Flashcards — 一个基于 React 19 + Vite 7 的纯前端闪卡�
 - 包管理器统一使用 pnpm，禁止 npm / yarn
 - 预览和部署端口固定为 5000
 - 项目为纯前端 SPA，无后端服务
-- 图片资源为 WebP 格式，按单元编号分目录
+- 图片资源为 WebP 格式，按首字母分目录
 - 课程数据为静态 JSON，构建时打包进产物
 
 ## 常见问题和预防

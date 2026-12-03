@@ -1,7 +1,7 @@
 {
   "name": "Cambridge FCE Flashcards",
   "short_name": "FCE Flashcards",
-  "description": "FCE-only picture-first vocabulary practice in 24 source units with British pronunciation.",
+  "description": "FCE-only (EVP B2) picture-first vocabulary practice, A to Z, with British pronunciation.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fff7df",

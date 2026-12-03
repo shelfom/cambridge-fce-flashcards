@@ -1,8 +1,8 @@
 # Cambridge FCE Flashcards · 剑桥 FCE 词卡
 
-The B2 First words beyond KET and PET, unit by unit, with pictures and a British voice.
+Every B2 word in Cambridge's English Vocabulary Profile that KET and PET don't cover, A to Z, with pictures and a British voice.
 
-B2 First 中超出 KET、PET 的单词，按单元学习，图文配英式发音。
+剑桥《英语词汇概览》(English Vocabulary Profile) B2 级里、KET 和 PET 没教过的全部单词，A–Z 分组，图文配英式发音。
 
 **Free · no sign-up · works on phones.** Part of [Free English Learning Tools](https://github.com/shelfom/free-english-learning-tools), 11 free websites for IELTS, Cambridge English and academic vocabulary.
 
@@ -12,10 +12,11 @@ B2 First 中超出 KET、PET 的单词，按单元学习，图文配英式发音
 
 ## What's inside
 
-- 418 FCE-only words across 24 units (no KET or PET overlap)
+- 2,432 FCE-only words and phrases from the English Vocabulary Profile B2 level, A to Z (every KET and PET word removed)
+- Topic lists (communication, work, money, health…) from the EVP's own topic labels
 - A storybook picture clue on every card
 - Natural British pronunciation, short Chinese gloss, plain-English meaning and example
-- Light and dark themes; progress and achievements saved
+- Light and dark themes; progress saved; congratulations after every letter
 
 ## Run it locally
 
@@ -47,7 +48,7 @@ Built by **Turtle Bay International Education (海归湾国际教育)**, an IELT
 
 - Code: [MIT](LICENSE).
 - Original learning content (illustrations, recordings, explanations, example sentences, model answers): free for non-commercial teaching and learning under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
-- Headwords from the *Objective First* (3rd edition) wordlist (© Cambridge University Press & Assessment).
+- Headwords and levels from the [English Vocabulary Profile](https://englishprofile.org/?menu=evp-online) (© Cambridge University Press & Assessment). Cambridge publishes no official FCE word list; EVP B2 is the level B2 First tests.
 - Unofficial practice material, not affiliated with or endorsed by Cambridge University Press & Assessment, the British Council or IDP. IELTS is their registered trademark. Rights holders can [open an issue](https://github.com/shelfom/cambridge-fce-flashcards/issues) and we will respond promptly.
 
 If this helped you, please ⭐ star the repo so other learners can find it.

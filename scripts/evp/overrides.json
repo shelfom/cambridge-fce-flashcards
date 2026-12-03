@@ -1,0 +1,38 @@
+{
+ "an-army-prison-refugee-etc-camp": {
+  "example": "The soldiers slept in a small army camp beside the forest.",
+  "highlight": "army camp"
+ },
+ "do-up-or-do-up": {
+  "example": null,
+  "highlight": "doing up"
+ },
+ "find-yourself-somewhere-doing": {
+  "example": null,
+  "highlight": "found herself"
+ },
+ "however-cold-difficult-slowly-etc": {
+  "example": null,
+  "highlight": "However tired"
+ },
+ "push-yourself": {
+  "example": null,
+  "highlight": "pushed herself"
+ },
+ "under-attack-control-investigation-etc": {
+  "example": null,
+  "highlight": "under repair"
+ },
+ "urban": {
+  "example": "She prefers quiet country villages to busy urban areas.",
+  "highlight": "urban"
+ },
+ "vacant": {
+  "example": "The seat beside me stayed vacant for the whole journey.",
+  "highlight": "vacant"
+ },
+ "wind-around-round-etc": {
+  "example": null,
+  "highlight": "wound the charger cable around"
+ }
+}

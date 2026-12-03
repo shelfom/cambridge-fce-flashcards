@@ -725,11 +725,6 @@ a:focus-visible,
 .letter-tile span { color: var(--muted); font-size: 9px; font-weight: 760; }
 .letter-tile.is-current span { color: currentColor; }
 
-.unit-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.unit-tile { min-height: 84px; }
-.unit-tile strong { font-size: 27px; }
-.unit-tile span { font-size: 10px; line-height: 1.25; }
-
 .appendix-list,
 .topic-list { display: grid; gap: 10px; }
 
@@ -927,10 +922,8 @@ a:focus-visible,
   .modal-tabs { top: -20px; margin-bottom: 15px; }
   .modal-tabs button { min-height: 36px; padding: 0 5px; font-size: 10px; }
   .letter-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-  .unit-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .letter-tile { min-height: 73px; border-radius: 15px; }
   .letter-tile strong { font-size: 25px; }
-  .unit-tile span { font-size: 8px; }
   .topic-card { grid-template-columns: minmax(0, 1fr) auto; min-height: 68px; padding: 12px; }
   .topic-preview { display: none; }
   .appendix-intro { align-items: start; font-size: 10px; }
@@ -1026,3 +1019,6 @@ a:focus-visible,
 @media (max-width: 360px), (max-height: 620px) and (max-width: 560px) {
   .app-shell { grid-template-rows: 39px minmax(0, 1fr) auto; }
 }
+
+.letter-tile strong.is-multi { font-size: 19px; letter-spacing: -0.02em; }
+.celebration-art.is-multi { font-size: clamp(28px, 3.6vw, 48px) !important; letter-spacing: -0.03em; }
